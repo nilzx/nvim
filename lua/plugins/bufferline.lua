@@ -20,19 +20,17 @@ return {
                 noremap = true,      -- non-recursive
                 silent = true,       -- do not show message
             }
+            vim.keymap.set("n", "<leader>w", ":Bdelete<CR>", {desc = "Close Buffer"})
+
             vim.keymap.set("n", "<A-u>", ":BufferLineCyclePrev<CR>", opts)
             vim.keymap.set("n", "<A-o>", ":BufferLineCycleNext<CR>", opts)
             vim.keymap.set("n", "<A-w>", ":Bdelete<CR>", opts)
             vim.keymap.set("n", "<A-d>", ":Bwipeout<CR>", opts)
-            vim.keymap.set("n", "<A-1>", ":BufferLineGoToBuffer 1<CR>", opts)
-            vim.keymap.set("n", "<A-2>", ":BufferLineGoToBuffer 2<CR>", opts)
-            vim.keymap.set("n", "<A-3>", ":BufferLineGoToBuffer 3<CR>", opts)
-            vim.keymap.set("n", "<A-4>", ":BufferLineGoToBuffer 4<CR>", opts)
-            vim.keymap.set("n", "<A-5>", ":BufferLineGoToBuffer 5<CR>", opts)
-            vim.keymap.set("n", "<A-6>", ":BufferLineGoToBuffer 6<CR>", opts)
-            vim.keymap.set("n", "<A-7>", ":BufferLineGoToBuffer 7<CR>", opts)
-            vim.keymap.set("n", "<A-8>", ":BufferLineGoToBuffer 8<CR>", opts)
-            vim.keymap.set("n", "<A-9>", ":BufferLineGoToBuffer -1<CR>", opts)
+            for i = 1, 9 do
+                vim.keymap.set("n", "<leader>" .. i, function()
+                    require("bufferline").go_to(i, true)
+                end)
+            end
         end
     }
 }

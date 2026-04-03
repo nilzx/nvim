@@ -5,8 +5,8 @@ local opts = {
 }
 local keymap = vim.keymap.set
 
-vim.g.mapleader = " "    --set leader key
 
+vim.g.mapleader = " "    --set leader key
 ---------------
 -- View Mode --
 ---------------
@@ -49,3 +49,4 @@ keymap("n", "<C-Right>", ":vertical resize +2<CR>", opts)
 -----------------
 -- Insert Mode --
 -----------------
+keymap("i", "<S-Tab>", "<C-d>", opts)
