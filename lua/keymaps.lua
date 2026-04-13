@@ -27,10 +27,10 @@ keymap("n", "<leader>nh", ":nohlsearch<CR>", opts)    -- clear search highlight
 keymap("n", "<Tab>", ">>", opts)    -- indent right
 keymap("n", "<S-Tab>", "<<", opts)    -- indent left
 -- Window Navigation
-keymap("n", "<A-h>", "<C-w>h", opts)    -- move to left window
-keymap("n", "<A-j>", "<C-w>j", opts)    -- move to down window
-keymap("n", "<A-k>", "<C-w>k", opts)    -- move to up window
-keymap("n", "<A-l>", "<C-w>l", opts)    -- move to right window
+keymap("n", "<leader>h", "<C-w>h", opts)    -- move to left window
+keymap("n", "<leader>j", "<C-w>j", opts)    -- move to down window
+keymap("n", "<leader>k", "<C-w>k", opts)    -- move to up window
+keymap("n", "<leader>l", "<C-w>l", opts)    -- move to right window
 keymap("n", "<leader>s", "<C-w>s", opts)    -- split window horizontally
 keymap("n", "<leader>v", "<C-w>v", opts)    -- split window vertically
 keymap("n", "<leader>q", "<C-w>q", opts) -- close window
